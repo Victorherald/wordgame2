@@ -680,6 +680,75 @@ className={`relative min-h-screen overflow-hidden ${
 
   </div>
 
+  ) : ChristmasTheme ? (
+  /* CHRISTMAS TITLE */
+  <div className="mb-4 relative">
+
+    <motion.h1
+      className={`${christmasFont.className} text-5xl md:text-6xl font-bold tracking-wide`}
+      animate={{
+        textShadow: [
+          "0 0 6px rgba(239,68,68,0.5), 0 0 14px rgba(34,197,94,0.35)",
+          "0 0 14px rgba(239,68,68,0.9), 0 0 32px rgba(34,197,94,0.6)",
+          "0 0 6px rgba(239,68,68,0.5), 0 0 14px rgba(34,197,94,0.35)",
+        ],
+      }}
+      transition={{
+        duration: 2.8,
+        repeat: Infinity,
+        ease: "easeInOut",
+      }}
+    >
+      <span className="text-red-400">Word</span>
+      <span className="text-green-400">igon</span>
+    </motion.h1>
+
+    {/* Christmas event label */}
+    <motion.div
+      initial={{ opacity: 0, x: 10, y: 5 }}
+      animate={{ opacity: 1, x: 0, y: 0 }}
+      transition={{ duration: 0.8, delay: 0.3 }}
+      className={`
+        ${christmasFont.className}
+        absolute
+        right-[-30px]
+        top-[-28px]
+        rotate-[-8deg]
+        text-2xl
+        md:text-3xl
+        text-red-400
+        pointer-events-none
+        select-none
+        whitespace-nowrap
+      `}
+      style={{
+        textShadow: `
+          0 0 6px rgba(239,68,68,0.9),
+          0 0 14px rgba(34,197,94,0.7),
+          0 0 24px rgba(239,68,68,0.6)
+        `,
+      }}
+    >
+      Christmas
+    </motion.div>
+
+    <p
+      className={`
+        ${christmasFont.className}
+        mt-5
+        text-green-200/70
+        text-sm
+        tracking-[0.25em]
+        uppercase
+      `}
+    >
+      The Ultimate Word Puzzle Game
+    </p>
+
+  </div>
+
+
+
 ) : ThanksgivingTheme ? (
   /* THANKSGIVING TITLE */
   <div className="mb-4 relative">
@@ -793,7 +862,7 @@ className={`relative min-h-screen overflow-hidden ${
   >
     Puzzlevard
   </motion.div>
-)}
+) }
 
     </div>
 
