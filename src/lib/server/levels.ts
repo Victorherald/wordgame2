@@ -19152,7 +19152,7 @@ export const levels: LevelData[] = [
   id: 593,
   name: "Level 593",
 
-  objective: { type: 'destroy' , objGoal: 16, tileType: "ice"},
+  objective: { type: 'defrost' , objGoal: 16, tileType: "ice"},
 
   moves: 40,
 
@@ -19184,6 +19184,367 @@ export const levels: LevelData[] = [
         ["normal", "ice", "normal", "normal", "normal", "normal", "ice", "normal"],
         ["ice", "normal", "normal", "normal", "normal", "normal", "normal", "ice"],
         ["removed", "normal", "ice", "ice", "ice", "ice", "normal", "removed"]
+  ],
+    groundLayout: [
+
+  ],
+
+  
+},
+
+
+{
+  id: 594,
+  name: "Level 594",
+
+  objective: { type: 'destroy' , objGoal: 19, tileType: "dull"},
+
+  moves: 40,
+
+  waterHeight: 8,
+
+ 
+
+  boulderHP: 3,
+  
+  fridgeCharge: 0,
+  fridgeChargeMax: 5,
+  fridgeHP: 9,
+   warpTurns: 30,
+  lockTurns: 13,
+  dullTurns: 29,
+  cursedTurns: 32,
+  boneRipeTurns: 8,
+  shouldFireSpawn: false,
+  boneTurns: 5,
+  allowHardLetters: false,
+  locked: true,
+
+  board: [ 
+        ["normal", "normal", "dull", "removed", "dull", "normal", "normal", "normal"],
+        ["normal", "normal", "dull", "removed", "dull", "normal", "normal", "normal"],
+        ["normal", "normal", "dull", "removed", "dull", "normal", "normal", "normal"],
+        ["normal", "normal", "dull", "dull", "dull", "normal", "normal", "normal"],
+        ["normal", "normal", "normal", "normal", "normal", "normal", "normal", "normal"],
+        ["normal", "dull", "dull", "dull", "dull", "dull", "dull", "normal"],
+        ["normal", "dull", "removed", "removed", "removed", "dull", "normal", "normal"],
+        ["normal", "dull", "removed", "removed", "removed", "dull", "normal", "normal"]
+  ],
+    groundLayout: [
+
+  ],
+
+  
+},
+
+
+{
+  id: 595,
+  name: "Level 595",
+
+  objective: { type: 'destroy' , objGoal: 19, tileType: "exclamator"},
+
+  moves: 36,
+
+  waterHeight: 8,
+
+ 
+
+  boulderHP: 3,
+  
+  fridgeCharge: 0,
+  fridgeChargeMax: 5,
+  fridgeHP: 9,
+   warpTurns: 30,
+  lockTurns: 13,
+  dullTurns: 29,
+  cursedTurns: 32,
+  boneRipeTurns: 8,
+  shouldFireSpawn: false,
+  boneTurns: 5,
+  allowHardLetters: false,
+  locked: true,
+
+  board: [ 
+        ["exclamator", "normal", "normal", "normal", "exclamator", "normal", "normal", "removed"],
+        ["normal", "normal", "exclamator", "normal", "normal", "normal", "exclamator", "removed"],
+        ["removed", "removed", "removed", "normal", "normal", "normal", "normal", "exclamator"],
+        ["exclamator", "normal", "normal", "normal", "normal", "normal", "normal", "normal"],
+        ["normal", "normal", "normal", "normal", "normal", "normal", "normal", "normal"],
+        ["removed", "removed", "removed", "normal", "normal", "normal", "normal", "exclamator"],
+        ["normal", "normal", "exclamator", "normal", "normal", "normal", "exclamator", "removed"],
+        ["exclamator", "normal", "normal", "normal", "exclamator", "normal", "normal", "removed"]
+  ],
+    groundLayout: [
+
+  ],
+
+  
+},
+
+
+{
+  id: 596,
+  name: "Level 596",
+
+  objective: { type: 'lightsUp' , objGoal: 4, tileType: "bulb"},
+
+  moves: 36,
+
+  waterHeight: 8,
+
+ 
+
+  boulderHP: 3,
+  
+  fridgeCharge: 0,
+  fridgeChargeMax: 5,
+  fridgeHP: 9,
+   warpTurns: 30,
+  lockTurns: 13,
+  dullTurns: 29,
+  cursedTurns: 32,
+  boneRipeTurns: 8,
+  shouldFireSpawn: false,
+  boneTurns: 5,
+  allowHardLetters: false,
+  locked: true,
+
+  board: [ 
+        ["removed", "removed", "removed", "removed", "removed", "removed", "removed", "removed"],
+        ["removed", "spiral", "boulder", "boulder", "boulder", "boulder", "boulder", "spiral"],
+        ["removed", "boulder", "fluorescent", "normal", "normal", "normal", "fluorescent", "boulder"],
+        ["spiral", "normal", "normal", "normal", "normal", "normal", "normal", "boulder"],
+        ["boulder", "normal", "normal", "normal", "normal", "normal", "boulder", "spiral"],
+        ["boulder", "fluorescent", "normal", "normal", "normal", "fluorescent", "boulder", "removed"],
+        ["spiral", "boulder", "boulder", "boulder", "boulder", "boulder", "spiral", "removed"],
+        ["removed", "removed", "removed", "removed", "removed", "removed", "removed", "removed"]
+  ],
+    groundLayout: [
+
+  ],
+
+  
+},
+
+
+{
+  id: 597,
+  name: "Level 597",
+
+  objective: { type: 'chamberDrain' , objGoal: 3, tileType: "chamber"},
+
+  moves: 25,
+
+  waterHeight: 3,
+
+ 
+
+  boulderHP: 3,
+  
+  fridgeCharge: 0,
+  fridgeChargeMax: 5,
+  fridgeHP: 9,
+   warpTurns: 30,
+  lockTurns: 13,
+  dullTurns: 29,
+  cursedTurns: 32,
+  boneRipeTurns: 8,
+  shouldFireSpawn: false,
+  boneTurns: 5,
+  allowHardLetters: false,
+  locked: true,
+
+  board: [ 
+        ["ice", "ice", "ice", "removed", "removed", "ice", "ice", "ice"],
+        ["ice", "chamber", "ice", "removed", "removed", "ice", "chamber", "ice"],
+        ["ice", "ice", "ice", "ice", "ice", "ice", "ice", "ice"],
+        ["removed", "normal", "ice", "chamber", "ice", "normal", "normal", "removed"],
+        ["removed", "normal", "ice", "ice", "ice", "normal", "normal", "removed"],
+        ["removed", "normal", "normal", "ice", "ice", "ice", "normal", "removed"],
+        ["removed", "normal", "normal", "ice", "chamber", "ice", "normal", "removed"],
+        ["removed", "fridge", "normal", "ice", "ice", "ice", "normal", "removed"]
+  ],
+    groundLayout: [
+
+  ],
+
+  
+},
+
+{
+  id: 598,
+  name: "Level 598",
+
+  objective: { type: 'score' , objGoal: 10000},
+
+  moves: 55,
+
+  waterHeight: 3,
+
+ 
+
+  boulderHP: 3,
+  
+  fridgeCharge: 0,
+  fridgeChargeMax: 5,
+  fridgeHP: 4,
+   warpTurns: 30,
+  lockTurns: 13,
+  dullTurns: 29,
+  cursedTurns: 40,
+  boneRipeTurns: 8,
+  shouldFireSpawn: false,
+  boneTurns: 5,
+  allowHardLetters: false,
+  locked: true,
+
+  board: [ 
+        ["cursed", "normal", "normal", "removed", "normal", "normal", "fridge", "normal"],
+        ["cursed", "normal", "normal", "removed", "normal", "fridge", "normal", "normal"],
+        ["cursed", "normal", "normal", "removed", "fridge", "normal", "normal", "normal"],
+        ["cursed", "normal", "normal", "removed", "normal", "normal", "normal", "normal"],
+        ["normal", "normal", "normal", "normal", "removed", "normal", "normal", "cursed"],
+        ["normal", "normal", "normal", "fridge", "removed", "normal", "normal", "cursed"],
+        ["normal", "normal", "fridge", "normal", "removed", "normal", "normal", "cursed"],
+        ["normal", "fridge", "normal", "normal", "removed", "normal", "normal", "cursed"]
+  ],
+    groundLayout: [
+
+  ],
+
+  
+},
+
+
+{
+  id: 598,
+  name: "Level 598",
+
+  objective: { type: 'chamberDrain' , objGoal: 7,},
+
+  moves: 20,
+
+  waterHeight: 3,
+
+ 
+
+  boulderHP: 3,
+  
+  fridgeCharge: 0,
+  fridgeChargeMax: 5,
+  fridgeHP: 4,
+   warpTurns: 30,
+  lockTurns: 13,
+  dullTurns: 29,
+  cursedTurns: 40,
+  boneRipeTurns: 8,
+  shouldFireSpawn: false,
+  boneTurns: 9,
+  allowHardLetters: false,
+  locked: true,
+
+  board: [ 
+        ["normal", "normal", "normal", "normal", "normal", "normal", "removed", "removed"],
+        ["normal", "normal", "normal", "normal", "normal", "normal", "removed", "removed"],
+        ["normal", "normal", "normal", "normal", "normal", "normal", "removed", "removed"],
+        ["normal", "normal", "normal", "normal", "normal", "normal", "removed", "removed"],
+        ["removed", "normal", "normal", "normal", "normal", "normal", "normal", "normal"],
+        ["removed", "normal", "normal", "normal", "normal", "normal", "normal", "normal"],
+        ["removed", "bone", "bone", "bone", "bone", "bone", "bone", "bone"],
+        ["removed", "chamber", "chamber", "chamber", "chamber", "chamber", "chamber", "chamber"]
+  ],
+    groundLayout: [
+
+  ],
+
+  
+},
+
+
+{
+  id: 599,
+  name: "Level 599",
+
+  objective: { type: 'defrost' , objGoal: 6,  tileType: "ice"},
+
+  moves: 20,
+
+  waterHeight: 3,
+
+ 
+
+  boulderHP: 3,
+  
+  fridgeCharge: 0,
+  fridgeChargeMax: 5,
+  fridgeHP: 4,
+   warpTurns: 30,
+  lockTurns: 13,
+  dullTurns: 29,
+  cursedTurns: 40,
+  boneRipeTurns: 8,
+  shouldFireSpawn: false,
+  boneTurns: 9,
+  allowHardLetters: false,
+  locked: true,
+
+  board: [ 
+        ["removed", "normal", "fire", "normal", "normal", "fire", "normal", "removed"],
+        ["removed", "normal", "normal", "normal", "normal", "normal", "normal", "removed"],
+        ["removed", "fire", "normal", "normal", "normal", "normal", "fire", "removed"],
+        ["normal", "normal", "normal", "ice", "ice", "normal", "normal", "normal"],
+        ["normal", "normal", "normal", "ice", "ice", "normal", "normal", "normal"],
+        ["removed", "ice", "normal", "normal", "normal", "normal", "ice", "removed"],
+        ["removed", "normal", "normal", "normal", "normal", "normal", "normal", "removed"],
+        ["removed", "normal", "ice", "normal", "normal", "ice", "normal", "removed"]
+  ],
+    groundLayout: [
+
+  ],
+
+  
+},
+
+
+
+
+{
+  id: 600,
+  name: "Level 600",
+
+  objective: { type: 'destroy' , objGoal: 14,  tileType: "TNT"},
+
+  moves: 20,
+
+  waterHeight: 3,
+
+ 
+
+  boulderHP: 3,
+  
+  fridgeCharge: 0,
+  fridgeChargeMax: 5,
+  fridgeHP: 4,
+   warpTurns: 30,
+  lockTurns: 13,
+  dullTurns: 29,
+  cursedTurns: 40,
+  boneRipeTurns: 8,
+  shouldFireSpawn: false,
+  boneTurns: 9,
+  allowHardLetters: false,
+  locked: true,
+
+  board: [ 
+             ["TNT", "normal", "TNT", "normal", "TNT", "normal", "normal", "normal"],
+             ["normal", "normal", "normal", "normal", "normal", "normal", "normal", "TNT"],
+             ["TNT", "normal", "TNT", "normal", "normal", "TNT", "normal", "normal"],
+             ["normal", "normal", "normal", "normal", "normal", "normal", "normal", "TNT"],
+             ["TNT", "normal", "normal", "normal", "normal", "normal", "normal", "normal"],
+             ["normal", "normal", "TNT", "normal", "normal", "TNT", "normal", "TNT"],
+             ["TNT", "normal", "normal", "normal", "normal", "normal", "normal", "normal"],
+             ["normal", "normal", "normal", "TNT", "normal", "TNT", "normal", "TNT"] 
   ],
     groundLayout: [
 
