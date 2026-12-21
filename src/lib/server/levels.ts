@@ -19242,7 +19242,7 @@ export const levels: LevelData[] = [
   id: 595,
   name: "Level 595",
 
-  objective: { type: 'destroy' , objGoal: 19, tileType: "exclamator"},
+  objective: { type: 'destroy' , objGoal: 11, tileType: "exclamator"},
 
   moves: 36,
 
