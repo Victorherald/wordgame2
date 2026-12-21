@@ -16892,7 +16892,7 @@ export const levels: LevelData[] = [
 
   objective: { type: 'chamberDrain' , objGoal:4},
 
-  moves: 40,
+  moves: 30,
  
   waterHeight: 4,
 
@@ -16909,14 +16909,14 @@ export const levels: LevelData[] = [
   cursedTurns: 32,
   boneRipeTurns: 5,
   boneTurns: 10,
-  allowHardLetters: false,
+  allowHardLetters: true,
   locked: true,
 
   board: [ 
+        ["chamber", "removed", "normal", "normal", "normal", "normal", "removed", "chamber"],
         ["normal", "removed", "normal", "normal", "normal", "normal", "removed", "normal"],
         ["normal", "removed", "normal", "normal", "normal", "normal", "removed", "normal"],
-        ["normal", "removed", "normal", "normal", "normal", "normal", "removed", "normal"],
-        ["normal", "normal", "normal", "normal", "normal", "normal", "normal", "normal"],
+        ["chamber", "normal", "normal", "normal", "normal", "normal", "normal", "chamber"],
         ["removed", "removed", "removed", "normal", "normal", "removed", "removed", "removed"],
         ["removed", "removed", "normal", "normal", "normal", "normal", "removed", "removed"],
         ["removed", "normal", "normal", "normal", "normal", "normal", "normal", "removed"],
