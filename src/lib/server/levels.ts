@@ -19376,51 +19376,6 @@ export const levels: LevelData[] = [
   id: 598,
   name: "Level 598",
 
-  objective: { type: 'score' , objGoal: 10000},
-
-  moves: 55,
-
-  waterHeight: 3,
-
- 
-
-  boulderHP: 3,
-  
-  fridgeCharge: 0,
-  fridgeChargeMax: 5,
-  fridgeHP: 4,
-   warpTurns: 30,
-  lockTurns: 13,
-  dullTurns: 29,
-  cursedTurns: 40,
-  boneRipeTurns: 8,
-  shouldFireSpawn: false,
-  boneTurns: 5,
-  allowHardLetters: false,
-  locked: true,
-
-  board: [ 
-        ["cursed", "normal", "normal", "removed", "normal", "normal", "fridge", "normal"],
-        ["cursed", "normal", "normal", "removed", "normal", "fridge", "normal", "normal"],
-        ["cursed", "normal", "normal", "removed", "fridge", "normal", "normal", "normal"],
-        ["cursed", "normal", "normal", "removed", "normal", "normal", "normal", "normal"],
-        ["normal", "normal", "normal", "normal", "removed", "normal", "normal", "cursed"],
-        ["normal", "normal", "normal", "fridge", "removed", "normal", "normal", "cursed"],
-        ["normal", "normal", "fridge", "normal", "removed", "normal", "normal", "cursed"],
-        ["normal", "fridge", "normal", "normal", "removed", "normal", "normal", "cursed"]
-  ],
-    groundLayout: [
-
-  ],
-
-  
-},
-
-
-{
-  id: 598,
-  name: "Level 598",
-
   objective: { type: 'chamberDrain' , objGoal: 7,},
 
   moves: 20,
